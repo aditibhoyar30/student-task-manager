@@ -20,6 +20,11 @@ A simple and responsive **Student Task Manager** web application that helps stud
 
 ---
 
+## 📸 Project Preview
+
+![Student Task Manager UI](assets/screenshot.png)
+
+
 ## 📂Future Enhancementse
 
 Save tasks using Local Storage
